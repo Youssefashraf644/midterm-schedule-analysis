@@ -22,3 +22,5 @@ This project extracts a student's personal midterm exam schedule from a universi
 ## How to Use
 - Run the Jupyter Notebook to generate the clean CSV file.
 - Open the `.pbix` file in Power BI Desktop to view the dashboard.
+
+![Dashboard Preview](dashboard-preview.png)
